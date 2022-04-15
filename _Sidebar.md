@@ -1,7 +1,7 @@
 ## ⭐️ [[Home]]
 
-## :collision: Requirements  
-[[Requirements List]]  
+## :collision: User Stories  
+[[User Story List]]  
 
 ## 🖌 Design
 [[Mockups]]  

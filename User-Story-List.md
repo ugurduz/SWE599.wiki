@@ -57,5 +57,6 @@
 
 
 ### User Stories by Category
+![image](https://user-images.githubusercontent.com/65074451/163596809-32cb3bd4-6af2-4e00-99c8-eeabd91d1f7a.png)
 
 
